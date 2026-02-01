@@ -15,3 +15,10 @@ Saksha Shetty
 
 ## Fun Fact
 I enjoy learning new things while listening to music 🎧
+## Hobbies
+- Coding small projects
+- Reading tech blogs
+- Playing chess
+
+## Favorite Language
+- Python 🐍
